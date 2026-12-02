@@ -7,4 +7,4 @@
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;Program of Study: Artificial Intelligence, Ph.D.</p>
 
-<p>&nbsp;&nbsp;&nbsp;&nbsp;Your UC Student ID Number: 005067646</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Your UC Student ID Number: *********</p>
